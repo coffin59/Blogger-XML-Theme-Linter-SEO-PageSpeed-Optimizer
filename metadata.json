@@ -1,0 +1,6 @@
+{
+  "name": "blogger-xml-auditor",
+  "description": "Strict XML linter, SEO/Accessibility/Core Web Vitals auditor, and one-click safe fixer for Google Blogger themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
